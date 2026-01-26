@@ -6,12 +6,12 @@ package es.texto;
  */
 public class App 
 {
-    public static void main( String[] args )
-    {
+    public static void main( String[] args ) {
     	System.out.println("inicio");
     	try {
     		 Texto t = new Texto(null,4);
-    	}catch(IllegalArgumentException ex){
+    	}
+    	catch(IllegalArgumentException ex){
     		System.err.println(ex.toString());
     	}
        
